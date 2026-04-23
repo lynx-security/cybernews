@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OffIntel - 2026-04-23</title>
+<style>
+:root { --bg: #0a0a0f; --card: #1a1a24; --text: #e0e0e0; --text2: #9090a0;
+  --red: #ff4444; --orange: #ff8800; --yellow: #ffcc00; --green: #00ff88; --cyan: #00ddff;
+  --border: #2a2a3a; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'JetBrains Mono', Consolas, monospace; background: var(--bg); color: var(--text); line-height: 1.6; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+header { text-align: center; padding: 30px 0; border-bottom: 2px solid var(--red); margin-bottom: 30px; }
+header h1 { color: var(--red); font-size: 2rem; letter-spacing: 3px; }
+h2 { color: var(--cyan); border-bottom: 1px solid var(--border); padding-bottom: 10px; margin: 30px 0 20px; }
+.immediate { background: linear-gradient(135deg, #330000, #220000); border: 2px solid var(--red); padding: 20px; border-radius: 8px; margin-bottom: 30px; }
+.immediate h2 { color: var(--red); border: none; }
+.story { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+.story.critical { border-left: 4px solid var(--red); }
+.story.high { border-left: 4px solid var(--orange); }
+.story.medium { border-left: 4px solid var(--yellow); }
+.story.low { border-left: 4px solid var(--green); }
+.story h3 { color: var(--text); font-size: 1.1rem; margin-bottom: 10px; }
+.meta { display: flex; flex-wrap: wrap; gap: 15px; font-size: 0.85rem; color: var(--text2); margin-bottom: 10px; }
+.badge { padding: 2px 10px; border-radius: 4px; font-weight: bold; font-size: 0.75rem; text-transform: uppercase; }
+.badge.critical { background: var(--red); color: #000; }
+.badge.high { background: var(--orange); color: #000; }
+.badge.medium { background: var(--yellow); color: #000; }
+.badge.low { background: var(--green); color: #000; }
+.tags { margin: 10px 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { background: var(--bg); padding: 4px 10px; border-radius: 4px; font-size: 0.8rem; border: 1px solid var(--border); }
+.summary { color: var(--text2); font-style: italic; margin: 10px 0; padding: 10px; background: rgba(255,255,255,0.03); border-radius: 4px; }
+.why { margin: 15px 0; padding: 10px; border-left: 3px solid #ff00aa; background: rgba(255,0,170,0.1); font-style: italic; }
+.keywords { font-size: 0.8rem; color: var(--text2); margin-top: 10px; }
+.source { font-size: 0.75rem; color: #606070; margin-top: 15px; word-break: break-all; }
+.content-box { margin: 15px 0; padding: 15px; background: #0f0f15; border-radius: 4px; max-height: 400px; overflow-y: auto; white-space: pre-wrap; font-size: 0.9rem; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin: 20px 0; }
+.stat-box { background: var(--card); padding: 20px; text-align: center; border-radius: 8px; }
+.stat-box h3 { color: var(--cyan); font-size: 2rem; }
+footer { text-align: center; padding: 30px; color: var(--text2); border-top: 1px solid var(--border); margin-top: 50px; }
+@media print { body { background: #fff; color: #000; } .story { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div class="container">
+<header><h1>🔴 OFFENSIVE SECURITY INTELLIGENCE</h1><p>2026-04-23</p></header>
+<div class='stats'><div class='stat-box'><h3>10</h3><p>Stories</p></div><div class='stat-box'><h3>10</h3><p>Critical</p></div><div class='stat-box'><h3>20</h3><p>Exploitable</p></div><div class='stat-box'><h3>4</h3><p>CVEs</p></div></div><div class='immediate'><h2>⚠️ IMMEDIATE OPERATOR ATTENTION</h2>
+<article class="story critical">
+<h3>Top 10 web hacking techniques of 2024: nominations open</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 497.9</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>PrivEsc</span><span class='tag'>Cloud</span><span class='tag'>RCE</span></div>
+<div class='summary'>Nominations are now open for the top 10 new web hacking techniques of 2024! Every year, security researchers from all over the world share their latest findings via blog posts, presentations, PoCs, an</div>
+
+<div class='why'>▸ Remote Code Execution vulnerability - high weaponization potential.</div>
+<div class='keywords'>Keywords: exploit, exploitation, zero day, rce, remote code execution, backdoor, privilege escalation, ssrf, sql injection, xss, cross-site scripting, payload, evasion, bypass, cloud, azure, supply chain, cve, vulnerability, vulnerable, compromise, attack technique</div>
+<div class="source">Source: https://portswigger.net/research/top-10-web-hacking-techniques-of-2024-nominations-open</div>
+</article>
+
+<article class="story critical">
+<h3>HTTP/1.1 must die: the desync endgame</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 271.7</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>Cloud</span></div>
+<div class='summary'>Abstract Upstream HTTP/1.1 is inherently insecure and regularly exposes millions of websites to hostile takeover. Six years of attempted mitigations have hidden the issue, but failed to fix it. This p</div>
+
+<div class='why'>▸ Discusses exploit techniques or proof-of-concepts.</div>
+<div class='keywords'>Keywords: exploit, exploitation, weaponized, xss, payload, bypass, cloud, aws, cve, vulnerability, vulnerable, compromise</div>
+<div class="source">Source: https://portswigger.net/research/http1-must-die</div>
+</article>
+
+<article class="story critical">
+<h3>The Fragile Lock:&amp;nbsp;Novel Bypasses For SAML Authentication</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 158.6</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>PrivEsc</span></div>
+<div class='summary'>TLDR This post shows how to achieve a full authentication bypass in the Ruby and PHP SAML ecosystem by exploiting several parser-level inconsistencies: including attribute pollution, namespace confusi</div>
+
+<div class='why'>▸ Discusses exploit techniques or proof-of-concepts.</div>
+<div class='keywords'>Keywords: bypass, exploit, exploitation, privilege escalation, cve, vulnerable</div>
+<div class="source">Source: https://portswigger.net/research/the-fragile-lock</div>
+</article>
+
+<article class="story critical">
+<h3>CrushFTP CVE-2025-31161 Auth Bypass and Post-Exploitation</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 137.5</span>
+<span>Huntress</span>
+</div>
+<div class='tags'><span class='tag'>Malware</span><span class='tag'>Exploitation</span><span class='tag'>CVE-2025-31161</span></div>
+<div class='summary'>Huntress observed in-the-wild exploitation of CVE-2025-31161, an authentication bypass vulnerability in versions of CrushFTP and further  post-exploitation leveraging MeshCentral and other malware.</div>
+
+<div class='why'>▸ Contains offensive security keywords: exploitation, bypass, cve.</div>
+<div class='keywords'>Keywords: exploitation, bypass, cve, malware, vulnerability</div>
+<div class="source">Source: https://www.huntress.com/blog/crushftp-cve-2025-31161-auth-bypass-and-post-exploitation</div>
+</article>
+
+<article class="story critical">
+<h3>Cookie Chaos: How to bypass __Host and __Secure cookie prefixes</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 135.2</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>PrivEsc</span></div>
+<div class='summary'>Browsers added cookie prefixes to protect your sessions and stop attackers from setting harmful cookies. In this post, you’ll see how to bypass cookie defenses using discrepancies in browser and serve</div>
+
+<div class='why'>▸ Contains offensive security keywords: bypass, vulnerability, vulnerable.</div>
+<div class='keywords'>Keywords: bypass, privilege escalation, xss, cross-site scripting, vulnerability, vulnerable</div>
+<div class="source">Source: https://portswigger.net/research/cookie-chaos-how-to-bypass-host-and-secure-cookie-prefixes</div>
+</article>
+
+<article class="story critical">
+<h3>Stealing HttpOnly cookies with the cookie sandwich technique</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 128.7</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span></div>
+<div class='summary'>In this post, I will introduce the "cookie sandwich" technique which lets you bypass the HttpOnly flag on certain servers. This research follows on from Bypassing WAFs with the phantom $Version cookie</div>
+
+<div class='why'>▸ Contains offensive security keywords: vulnerability, xss, bypass.</div>
+<div class='keywords'>Keywords: bypass, exploit, xss, aws, vulnerability, vulnerable</div>
+<div class="source">Source: https://portswigger.net/research/stealing-httponly-cookies-with-the-cookie-sandwich-technique</div>
+</article>
+
+<article class="story critical">
+<h3>New crazy payloads in the URL Validation Bypass Cheat Sheet</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 123.5</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>Cloud</span></div>
+<div class='summary'>The strength of our URL Validation Bypass Cheat Sheet lies in the contributions from the web security community, and today’s update is no exception. We are excited to introduce a new and improved IP a</div>
+
+<div class='why'>▸ Payload development or delivery methods. Discusses exploit techniques or proof-of-concepts.</div>
+<div class='keywords'>Keywords: bypass, exploit, ssrf, payload, cloud</div>
+<div class="source">Source: https://portswigger.net/research/new-crazy-payloads-in-the-url-validation-bypass-cheat-sheet</div>
+</article>
+
+<article class="story critical">
+<h3>Top 10 web hacking techniques of 2025</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 119.6</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>RCE</span></div>
+<div class='summary'>Welcome to the Top 10 Web Hacking Techniques of 2025, the 19th edition of our annual community-powered effort to identify the most innovative must-read web security research published in the last year</div>
+
+<div class='why'>▸ Contains offensive security keywords: vulnerability, exploitation, sql injection.</div>
+<div class='keywords'>Keywords: exploit, exploitation, rce, ssrf, sql injection, xss, vulnerability</div>
+<div class="source">Source: https://portswigger.net/research/top-10-web-hacking-techniques-of-2025</div>
+</article>
+
+<article class="story critical">
+<h3>Document My Pentest: you hack, the AI writes it up!</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 118.3</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Pentesting</span></div>
+<div class='summary'>Tired of repeating yourself? Automate your web security audit trail. In this post I'll introduce a new Burp AI extension that takes the boring bits out of your pen test. Web security testing can be a</div>
+
+<div class='why'>▸ Contains penetration testing techniques or tools.</div>
+<div class='keywords'>Keywords: pentest, xss, vulnerability</div>
+<div class="source">Source: https://portswigger.net/research/document-my-pentest</div>
+</article>
+
+<article class="story critical">
+<h3>PeerBlight Linux Backdoor Exploits React2Shell CVE-2025-55182</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 113.5</span>
+<span>Huntress</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>CVE-2025-55182</span></div>
+<div class='summary'>Huntress is seeing threat actors exploit React2Shell (CVE-2025-55182) to deploy a Linux backdoor, a reverse proxy tunnel, and a Go-based post-exploitation implant.</div>
+
+<div class='why'>▸ Discusses exploit techniques or proof-of-concepts.</div>
+<div class='keywords'>Keywords: backdoor, cve, exploit, exploitation, implant</div>
+<div class="source">Source: https://www.huntress.com/blog/peerblight-linux-backdoor-exploits-react2shell</div>
+</article>
+</div><h2>📰 ALL STORIES (10 total)</h2>
+<article class="story critical">
+<h3>Top 10 web hacking techniques of 2024: nominations open</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 497.9</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>PrivEsc</span><span class='tag'>Cloud</span><span class='tag'>RCE</span></div>
+<div class='summary'>Nominations are now open for the top 10 new web hacking techniques of 2024! Every year, security researchers from all over the world share their latest findings via blog posts, presentations, PoCs, an</div>
+
+<div class='why'>▸ Remote Code Execution vulnerability - high weaponization potential.</div>
+<div class='keywords'>Keywords: exploit, exploitation, zero day, rce, remote code execution, backdoor, privilege escalation, ssrf, sql injection, xss, cross-site scripting, payload, evasion, bypass, cloud, azure, supply chain, cve, vulnerability, vulnerable, compromise, attack technique</div>
+<div class="source">Source: https://portswigger.net/research/top-10-web-hacking-techniques-of-2024-nominations-open</div>
+</article>
+
+<article class="story critical">
+<h3>HTTP/1.1 must die: the desync endgame</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 271.7</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>Cloud</span></div>
+<div class='summary'>Abstract Upstream HTTP/1.1 is inherently insecure and regularly exposes millions of websites to hostile takeover. Six years of attempted mitigations have hidden the issue, but failed to fix it. This p</div>
+
+<div class='why'>▸ Discusses exploit techniques or proof-of-concepts.</div>
+<div class='keywords'>Keywords: exploit, exploitation, weaponized, xss, payload, bypass, cloud, aws, cve, vulnerability, vulnerable, compromise</div>
+<div class="source">Source: https://portswigger.net/research/http1-must-die</div>
+</article>
+
+<article class="story critical">
+<h3>The Fragile Lock:&amp;nbsp;Novel Bypasses For SAML Authentication</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 158.6</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>PrivEsc</span></div>
+<div class='summary'>TLDR This post shows how to achieve a full authentication bypass in the Ruby and PHP SAML ecosystem by exploiting several parser-level inconsistencies: including attribute pollution, namespace confusi</div>
+
+<div class='why'>▸ Discusses exploit techniques or proof-of-concepts.</div>
+<div class='keywords'>Keywords: bypass, exploit, exploitation, privilege escalation, cve, vulnerable</div>
+<div class="source">Source: https://portswigger.net/research/the-fragile-lock</div>
+</article>
+
+<article class="story critical">
+<h3>CrushFTP CVE-2025-31161 Auth Bypass and Post-Exploitation</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 137.5</span>
+<span>Huntress</span>
+</div>
+<div class='tags'><span class='tag'>Malware</span><span class='tag'>Exploitation</span><span class='tag'>CVE-2025-31161</span></div>
+<div class='summary'>Huntress observed in-the-wild exploitation of CVE-2025-31161, an authentication bypass vulnerability in versions of CrushFTP and further  post-exploitation leveraging MeshCentral and other malware.</div>
+
+<div class='why'>▸ Contains offensive security keywords: exploitation, bypass, cve.</div>
+<div class='keywords'>Keywords: exploitation, bypass, cve, malware, vulnerability</div>
+<div class="source">Source: https://www.huntress.com/blog/crushftp-cve-2025-31161-auth-bypass-and-post-exploitation</div>
+</article>
+
+<article class="story critical">
+<h3>Cookie Chaos: How to bypass __Host and __Secure cookie prefixes</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 135.2</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>PrivEsc</span></div>
+<div class='summary'>Browsers added cookie prefixes to protect your sessions and stop attackers from setting harmful cookies. In this post, you’ll see how to bypass cookie defenses using discrepancies in browser and serve</div>
+
+<div class='why'>▸ Contains offensive security keywords: bypass, vulnerability, vulnerable.</div>
+<div class='keywords'>Keywords: bypass, privilege escalation, xss, cross-site scripting, vulnerability, vulnerable</div>
+<div class="source">Source: https://portswigger.net/research/cookie-chaos-how-to-bypass-host-and-secure-cookie-prefixes</div>
+</article>
+
+<article class="story critical">
+<h3>Stealing HttpOnly cookies with the cookie sandwich technique</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 128.7</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span></div>
+<div class='summary'>In this post, I will introduce the "cookie sandwich" technique which lets you bypass the HttpOnly flag on certain servers. This research follows on from Bypassing WAFs with the phantom $Version cookie</div>
+
+<div class='why'>▸ Contains offensive security keywords: vulnerability, xss, bypass.</div>
+<div class='keywords'>Keywords: bypass, exploit, xss, aws, vulnerability, vulnerable</div>
+<div class="source">Source: https://portswigger.net/research/stealing-httponly-cookies-with-the-cookie-sandwich-technique</div>
+</article>
+
+<article class="story critical">
+<h3>New crazy payloads in the URL Validation Bypass Cheat Sheet</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 123.5</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>Cloud</span></div>
+<div class='summary'>The strength of our URL Validation Bypass Cheat Sheet lies in the contributions from the web security community, and today’s update is no exception. We are excited to introduce a new and improved IP a</div>
+
+<div class='why'>▸ Payload development or delivery methods. Discusses exploit techniques or proof-of-concepts.</div>
+<div class='keywords'>Keywords: bypass, exploit, ssrf, payload, cloud</div>
+<div class="source">Source: https://portswigger.net/research/new-crazy-payloads-in-the-url-validation-bypass-cheat-sheet</div>
+</article>
+
+<article class="story critical">
+<h3>Top 10 web hacking techniques of 2025</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 119.6</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>RCE</span></div>
+<div class='summary'>Welcome to the Top 10 Web Hacking Techniques of 2025, the 19th edition of our annual community-powered effort to identify the most innovative must-read web security research published in the last year</div>
+
+<div class='why'>▸ Contains offensive security keywords: vulnerability, exploitation, sql injection.</div>
+<div class='keywords'>Keywords: exploit, exploitation, rce, ssrf, sql injection, xss, vulnerability</div>
+<div class="source">Source: https://portswigger.net/research/top-10-web-hacking-techniques-of-2025</div>
+</article>
+
+<article class="story critical">
+<h3>Document My Pentest: you hack, the AI writes it up!</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 118.3</span>
+<span>PortSwigger Research</span>
+</div>
+<div class='tags'><span class='tag'>Pentesting</span></div>
+<div class='summary'>Tired of repeating yourself? Automate your web security audit trail. In this post I'll introduce a new Burp AI extension that takes the boring bits out of your pen test. Web security testing can be a</div>
+
+<div class='why'>▸ Contains penetration testing techniques or tools.</div>
+<div class='keywords'>Keywords: pentest, xss, vulnerability</div>
+<div class="source">Source: https://portswigger.net/research/document-my-pentest</div>
+</article>
+
+<article class="story critical">
+<h3>PeerBlight Linux Backdoor Exploits React2Shell CVE-2025-55182</h3>
+<div class="meta">
+<span class="badge critical">CRITICAL</span>
+<span>Score: 113.5</span>
+<span>Huntress</span>
+</div>
+<div class='tags'><span class='tag'>Exploitation</span><span class='tag'>CVE-2025-55182</span></div>
+<div class='summary'>Huntress is seeing threat actors exploit React2Shell (CVE-2025-55182) to deploy a Linux backdoor, a reverse proxy tunnel, and a Go-based post-exploitation implant.</div>
+
+<div class='why'>▸ Discusses exploit techniques or proof-of-concepts.</div>
+<div class='keywords'>Keywords: backdoor, cve, exploit, exploitation, implant</div>
+<div class="source">Source: https://www.huntress.com/blog/peerblight-linux-backdoor-exploits-react2shell</div>
+</article>
+<footer>
+<p>Generated by OffIntel on 2026-04-23T13:16:22.728821</p>
+<p>For offensive security professionals only</p>
+</footer>
+</div></body></html>

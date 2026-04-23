@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+data/offintel.db
+logs/*.log
+data/output/*.json
+site/*
+!site/.nojekyll
+!site/CNAME
+
+.pytest_cache/
+.mypy_cache/

@@ -1,0 +1,264 @@
+# Offensive Security News Sources Configuration
+# RSS feeds are preferred; fallback to HTML scraping if not available
+
+sources:
+  # Tier 1: Primary Offensive Security Sources
+  - name: "PortSwigger Research"
+    url: "https://portswigger.net/research/rss"
+    type: "rss"
+    category: "research"
+    priority: 10
+
+  - name: "SpecterOps"
+    url: "https://specterops.io/blog/"
+    type: "html"
+    rss_url: null
+    selectors:
+      article: "article.post-preview, .blog-post"
+      title: "h2 a, .post-title"
+      link: "a[href]"
+      date: "time, .post-date"
+      summary: ".post-excerpt, .entry-summary"
+    category: "redteam"
+    priority: 10
+
+  - name: "TrustedSec"
+    url: "https://trustedsec.com/blog"
+    type: "html"
+    rss_url: "https://trustedsec.com/feed"
+    selectors:
+      article: "article, .blog-card"
+      title: "h2 a, .entry-title"
+      link: "a[href]"
+      date: "time, .published"
+      summary: ".entry-summary, .excerpt"
+    category: "redteam"
+    priority: 10
+
+  - name: "Bishop Fox"
+    url: "https://bishopfox.com/blog/"
+    type: "rss"
+    rss_url: "https://bishopfox.com/blog/feed/"
+    category: "redteam"
+    priority: 10
+
+  # Tier 2: Security News with Strong Offensive Content
+  - name: "The Hacker News"
+    url: "https://feeds.feedburner.com/TheHackersNews"
+    type: "rss"
+    category: "news"
+    priority: 8
+
+  - name: "BleepingComputer"
+    url: "https://www.bleepingcomputer.com/feed/"
+    type: "rss"
+    category: "news"
+    priority: 7
+
+  - name: "Krebs on Security"
+    url: "https://krebsonsecurity.com/feed/"
+    type: "rss"
+    category: "news"
+    priority: 8
+
+  - name: "Dark Reading"
+    url: "https://www.darkreading.com/rss.xml"
+    type: "rss"
+    category: "news"
+    priority: 6
+
+  - name: "SecurityWeek"
+    url: "https://www.securityweek.com/feed/"
+    type: "rss"
+    category: "news"
+    priority: 6
+
+  # Tier 3: Vendor/Research Blogs
+  - name: "Rapid7 Blog"
+    url: "https://www.rapid7.com/blog/rss/"
+    type: "rss"
+    category: "research"
+    priority: 7
+
+  - name: "Cisco Talos"
+    url: "https://blog.talosintelligence.com/rss/"
+    type: "rss"
+    category: "threat_intel"
+    priority: 7
+
+  - name: "Red Canary"
+    url: "https://redcanary.com/feed/"
+    type: "rss"
+    category: "threat_intel"
+    priority: 8
+
+  - name: "Huntress"
+    url: "https://www.huntress.com/blog/rss.xml"
+    type: "rss"
+    category: "threat_intel"
+    priority: 7
+
+  - name: "Google Cloud Threat Intelligence"
+    url: "https://cloud.google.com/blog/products/security-threat-intelligence/rss"
+    type: "rss"
+    category: "threat_intel"
+    priority: 7
+
+  - name: "Microsoft Security"
+    url: "https://www.microsoft.com/security/blog/feed/"
+    type: "rss"
+    category: "research"
+    priority: 6
+
+  # Tier 4: Exploit Database and CISA
+  - name: "Exploit Database"
+    url: "https://www.exploit-db.com/rss.xml"
+    type: "rss"
+    category: "exploits"
+    priority: 10
+
+  - name: "CISA Alerts"
+    url: "https://www.cisa.gov/news.xml"
+    type: "rss"
+    category: "alerts"
+    priority: 9
+
+  - name: "SANS Internet Storm Center"
+    url: "https://isc.sans.edu/rssfeed.xml"
+    type: "rss"
+    category: "news"
+    priority: 7
+
+# Offensive Security Keywords for Relevance Scoring
+# Higher weight = more important for offensive operators
+keywords:
+  # Critical - highest relevance
+  - term: "pentest"
+    weight: 10
+    variations: ["pentesting", "penetration test", "penetration testing"]
+  - term: "red team"
+    weight: 10
+    variations: ["red teaming", "adversary simulation"]
+  - term: "exploit"
+    weight: 10
+    variations: ["exploitation", "weaponized"]
+  - term: "zero-day"
+    weight: 10
+    variations: ["0day", "zero day"]
+  - term: "RCE"
+    weight: 10
+    variations: ["remote code execution"]
+
+  # High relevance
+  - term: "C2"
+    weight: 9
+    variations: ["command and control", "beacon"]
+  - term: "persistence"
+    weight: 9
+    variations: ["backdoor", "implant"]
+  - term: "privilege escalation"
+    weight: 9
+    variations: ["privesc", "elevation", "UAC bypass"]
+  - term: "lateral movement"
+    weight: 9
+    variations: ["pivot", "pivoting"]
+  - term: "credential theft"
+    weight: 9
+    variations: ["password hash", "ntlm hash", "kerberoast"]
+
+  # Attack techniques
+  - term: "phishing"
+    weight: 8
+    variations: ["spear phishing", "phishing kit", "credential harvesting"]
+  - term: "Active Directory"
+    weight: 8
+    variations: ["AD attack", "domain admin"]
+  - term: "Kerberos"
+    weight: 8
+    variations: ["golden ticket", "silver ticket", "AS-REP roasting"]
+  - term: "NTLM relay"
+    weight: 8
+    variations: ["ntlm relay", "relay attack"]
+  - term: "SSRF"
+    weight: 8
+    variations: ["server-side request forgery"]
+  - term: "SQLi"
+    weight: 8
+    variations: ["sql injection"]
+  - term: "XSS"
+    weight: 7
+    variations: ["cross-site scripting"]
+  - term: "RCE"
+    weight: 9
+
+  # Malware and payloads
+  - term: "malware"
+    weight: 6
+    variations: ["malicious software", "trojan"]
+  - term: "payload"
+    weight: 8
+    variations: ["shellcode", "stager"]
+  - term: "loader"
+    weight: 7
+    variations: ["malware loader", "dropper"]
+  - term: "evasion"
+    weight: 8
+    variations: ["bypass", "evasion technique", "AMSI bypass"]
+  - term: "OPSEC"
+    weight: 8
+    variations: ["operational security"]
+
+  # Cloud attacks
+  - term: "cloud"
+    weight: 5
+    variations: ["aws", "azure", "gcp"]
+  - term: "container escape"
+    weight: 8
+    variations: ["docker escape", "kubernetes escape"]
+  - term: "supply chain"
+    weight: 7
+    variations: ["dependency confusion", "typosquatting"]
+
+  # Vulnerability types
+  - term: "CVE"
+    weight: 6
+    variations: ["vulnerability"]
+  - term: "vulnerability"
+    weight: 5
+    variations: ["vulnerable"]
+
+  # Breach and TTPs
+  - term: "breach"
+    weight: 6
+    variations: ["data breach", "compromise"]
+  - term: "ransomware"
+    weight: 5
+    variations: ["ransomware group", "extortion"]
+  - term: "TTP"
+    weight: 7
+    variations: ["tactics techniques procedures", "attack technique"]
+
+# Negative keywords - content to exclude (lower relevance)
+exclusion_keywords:
+  - "crypto"
+  - "cryptocurrency"
+  - "bitcoin"
+  - "blockchain"
+  - "compliance"
+  - "GDPR"
+  - "CCPA"
+  - "privacy law"
+  - "stock price"
+  - "earnings"
+  - "quarterly results"
+  - "IPO"
+  - "funding"
+  - "acquisition"
+  - "merger"
+  - "partnership"
+  - "product launch"
+  - "press release"
+  - "executive interview"
+  - "CISO"
+  - "board"
+  - "governance"
